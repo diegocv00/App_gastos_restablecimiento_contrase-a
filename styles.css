@@ -1,0 +1,225 @@
+/* styles.css */
+:root {
+    --bg-cream: #FDF6EC;
+    --bg-input: #FFF8F0;
+    --orange-brand: #F36F21;
+    --orange-hover: #e05e12;
+    --orange-soft: #FCD3B3;
+    --text-gray: #4a4a4a;
+    --white: #ffffff;
+}
+
+body {
+    background-color: var(--bg-cream);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1rem;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 2rem;
+    box-shadow: 0 10px 25px rgba(243, 111, 33, 0.15);
+    /* Sombra naranja suave */
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    color: #333;
+    margin: 0 0 0.5rem 0;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: var(--orange-brand);
+    font-weight: 600;
+    margin: 0;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--orange-brand);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-icon {
+    position: absolute;
+    left: 1rem;
+    color: var(--orange-brand);
+    font-size: 1.1rem;
+}
+
+.input-field {
+    width: 100%;
+    padding: 0.9rem 1rem 0.9rem 3rem;
+    /* Espacio para el icono */
+    background-color: var(--bg-input);
+    border: 1px solid var(--orange-soft);
+    border-radius: 1rem;
+    font-size: 1rem;
+    color: var(--text-gray);
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-field:focus {
+    border-color: var(--orange-brand);
+    box-shadow: 0 0 0 3px rgba(243, 111, 33, 0.1);
+}
+
+.password-toggle {
+    position: absolute;
+    right: 1rem;
+    cursor: pointer;
+    color: var(--orange-brand);
+    opacity: 0.6;
+}
+
+.password-toggle:hover {
+    opacity: 1;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 0.9rem;
+    background-color: var(--orange-brand);
+    color: white;
+    border: none;
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--orange-hover);
+}
+
+.btn-primary:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.message {
+    margin-top: 1rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: none;
+    /* Oculto por defecto */
+}
+
+.message.success {
+    color: #16a34a;
+    display: block;
+}
+
+.message.error {
+    color: #dc2626;
+    display: block;
+}
+
+.footer {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.footer-link {
+    color: var(--orange-brand);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-link:hover {
+    text-decoration: underline;
+}
+
+.message.visible {
+    display: block;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.success-view {
+    text-align: center;
+    padding: 1rem 0;
+}
+
+.success-icon {
+    font-size: 4rem;
+    color: #22c55e;
+    /* Verde éxito */
+    margin-bottom: 1rem;
+    animation: bounce 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.success-title {
+    color: #1f2937;
+    margin: 0 0 0.5rem 0;
+    font-size: 1.5rem;
+}
+
+.success-hint {
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-top: 1.5rem;
+}
+
+/* Animaciones suaves */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0% {
+        transform: scale(0);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
